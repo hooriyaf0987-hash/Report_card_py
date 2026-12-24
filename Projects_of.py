@@ -12,3 +12,4 @@ print(total_marks, type(total_marks))
 # Arav <class 'str'>
 # True <class 'bool'>
 # 100 <class 'int'>
+https://python-playground.com/s/4b7602fa-7769-44fe-98f7-4944b44d01aa
